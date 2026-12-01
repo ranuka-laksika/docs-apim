@@ -90,6 +90,7 @@ jobs:
                 model: "claude-haiku-5-5",
                 max_tokens: 1024,
                 output_config: { effort: "low" },
+                thinking: { type: "disabled" },
                 system: $system,
                 messages: [{
                   role: "user",
